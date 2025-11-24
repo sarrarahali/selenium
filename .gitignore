@@ -1,0 +1,6 @@
+# Ignore Chrome deb et autres gros fichiers
+*.deb
+*.zip
+*.tar.gz
+*.pyc
+venv/
